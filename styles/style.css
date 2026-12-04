@@ -1,17 +1,38 @@
-.header{}
+.header{
+    width: 1100px;
+    height: 293px;
+}
 
 .menu{}
 
 .contact{}
 
-.main{}
+.main{
+    width: 1100px;
+    height: 2375px;
+}
 
-.cover{}
+.cover{
+    width: 1100px;
+    height: 757px;
+    background-image: url("../images/cover.jpg");
+    background-size: cover;
+    background-position: center;
+}
 
 .description{}
 
-.lots{}
+.lots{
+    width: 1052px;
+    height: 723px;
+}
 
-.about{}
+.about{
+    width: 1052px;
+    height: 595px;
+}
 
-.footer{}
+.footer{
+    width: 1100px;
+    height: 180px;
+}
