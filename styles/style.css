@@ -1,11 +1,51 @@
 .header{
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    align-items: center;
     width: 1100px;
     height: 293px;
 }
 
-.menu{}
+.menu{
+    justify-self: start;
+}
 
-.contact{}
+.menu ul{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    list-style: circle;
+    padding-left: 50px;
+}
+
+.menu-item{
+    list-style: none;
+}
+
+.logo{
+    display: block;
+    justify-self: center;
+    width: 148px;
+}
+
+.contact{
+    display: flex;
+    flex-direction: column;
+    justify-self: end;
+    font-style: normal;
+    width: 240px;
+    font-size: 18px;
+    line-height: 24px;
+    margin-right: 50px;
+}
+
+.underline{
+    text-decoration: none;
+    text-decoration-line: underline;
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
 
 .main{
     width: 1100px;
