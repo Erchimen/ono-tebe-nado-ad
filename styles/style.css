@@ -44,7 +44,7 @@
     flex-direction: column;
     justify-self: end;
     font-style: normal;
-    width: 240px;
+    max-width: 240px;
     font-size: 18px;
     line-height: 24px;
     margin-right: 50px;
@@ -62,14 +62,93 @@
 }
 
 .cover{
+    position: relative;
     width: 1100px;
-    height: 757px;
+    min-height: 757px;
+    padding: 165px 50px 50px;
     background-image: url("../images/cover.jpg");
     background-size: cover;
     background-position: center;
+    z-index: 0;
 }
 
-.description{}
+.overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.cover__title{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 100px;
+    line-height: 115px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    z-index: 2;
+}
+
+.aligned-text{
+    display: block;
+}
+
+.aligned-text_left{
+    text-align: left;
+}
+
+.aligned-text_center{
+    text-align: center;
+}   
+
+.aligned-text_right{
+    text-align: right;
+}
+
+.letter-spacing-extended{
+    letter-spacing: 30px;
+}
+
+.no-letter-spacing{
+    letter-spacing: 0px;
+}
+
+.cover__description{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 107px;
+    margin-top: 118px;
+}
+
+.cover__description-text{
+    font-weight: 400px;
+    font-size: 22px;
+    line-height: 28px;
+    text-transform: uppercase;
+    word-spacing: 17px;
+    color: #FFFFFF;
+}
+
+.bet-button{
+    font-family: inherit;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 12px 32px;
+}
 
 .lots{
     width: 1052px;
