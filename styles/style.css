@@ -6,29 +6,40 @@
     height: 293px;
 }
 
-.menu{
+.header__menu{
     justify-self: start;
 }
 
-.menu ul{
+.header__links-list{
     display: flex;
     flex-direction: row;
-    gap: 30px;
-    list-style: circle;
     padding-left: 50px;
+    list-style: circle;
+    gap: 32px;
 }
 
-.menu-item{
+.header__links-list-item{
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.header__links-list-item_no-bullit{
     list-style: none;
+    text-decoration-line: none;
 }
 
-.logo{
+.header__logo{
     display: block;
     justify-self: center;
     width: 148px;
 }
 
-.contact{
+.header__logo-image{
+    width: 100%;
+}
+
+.address{
     display: flex;
     flex-direction: column;
     justify-self: end;
@@ -39,9 +50,7 @@
     margin-right: 50px;
 }
 
-.underline{
-    text-decoration: none;
-    text-decoration-line: underline;
+.header__address{
     text-decoration-skip-ink: none;
     text-decoration-thickness: 1px;
     text-underline-offset: 4px;
