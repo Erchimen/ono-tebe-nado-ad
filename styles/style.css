@@ -2,7 +2,8 @@
     display: grid;
     grid-template-columns: 1fr min-content 1fr;
     align-items: center;
-    width: 1100px;
+    max-width: 1100px;
+    width: 100%;
     height: 293px;
 }
 
@@ -58,13 +59,15 @@
 }
 
 .main {
-    width: 1100px;
+    max-width: 1100px;
+    width: 100%;
     height: 2375px;
 }
 
 .cover {
     position: relative;
-    width: 1100px;
+    max-width: 1100px;
+    width: 100%;
     min-height: 757px;
     padding: 165px 50px 50px;
     background-image: url("../images/cover.jpg");
@@ -105,7 +108,7 @@
 
 .aligned-text_center {
     text-align: center;
-}   
+}
 
 .aligned-text_right {
     text-align: right;
@@ -129,7 +132,7 @@
 }
 
 .cover__description-text {
-    font-weight: 400px;
+    font-weight: 400;
     font-size: 22px;
     line-height: 28px;
     text-transform: uppercase;
@@ -153,7 +156,8 @@
 .lots {
     list-style: none;
     position: relative;
-    width: 1052px;
+    max-width: 1052px;
+    width: 100%;
     height: 723px;
     margin: 180px 24px 0;
 }
@@ -176,22 +180,23 @@
     flex-direction: row;
     flex-wrap: wrap;
     gap: 25px;
-    width: 1052px;
+    max-width: 1052px;
+    width: 100%;
     min-height: 596px;
 }
 
-.lots__card-list-item{
+.lots__card-list-item {
     position: relative;
     width: 334px;
     list-style: none;
 }
 
-.card-link{
+.card-link {
     height: 100%;
     text-decoration: none;
 }
 
-.card{
+.card {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -203,19 +208,19 @@
     z-index: -1;
 }
 
-.card_type_film{
+.card_type_film {
     background-image: url("../images/card-lot-01.jpg");
 }
 
-.card_type_book{
+.card_type_book {
     background-image: url("../images/card-lot-02.jpg");
 }
 
-.card_type_picture{
+.card_type_picture {
     background-image: url("../images/card-lot-03.jpg");
 }
 
-.card__title{
+.card__title {
     font-weight: 700;
     font-style: bold;
     font-size: 22px;
@@ -229,7 +234,7 @@
     text-underline-offset: 3px;
 }
 
-.card__text{
+.card__text {
     font-weight: 400;
     font-style: normal;
     font-size: 20px;
@@ -239,7 +244,7 @@
     z-index: 1;
 }
 
-.lots__look-more-link{
+.lots__look-more-link {
     display: flex;
     align-items: end;
     height: 53px;
@@ -261,12 +266,12 @@
     margin: 120px 24px;
 }
 
-.about__column{
+.about__column {
     height: 449px;
     margin: auto 0px 13px 25px;
 }
 
-.about__logo{
+.about__logo {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -277,18 +282,18 @@
     border-radius: 50%;
 }
 
-.about__logo-image{
+.about__logo-image {
     width: 148px;
     height: 114px;
 }
 
-.about__title{
+.about__title {
     font-size: 40px;
     margin-top: 3px;
     text-transform: uppercase;
 }
 
-.about__text{
+.about__text {
     display: flex;
     flex-direction: column;
     font-size: 20px;
@@ -304,49 +309,50 @@
     grid-template-columns: 1fr 1fr 1fr;
     padding-left: 50px;
     padding-right: 50px;
-    width: 1100px;
+    max-width: 1100px;
+    width: 100%;
     height: 180px;
 }
 
-.footer__menu{
+.footer__menu {
     display: flex;
     justify-content: center;
 }
 
-.footer__menu-list{
+.footer__menu-list {
     display: flex;
     flex-direction: column;
     text-align: center;
     list-style: none;
 }
 
-.footer__menu-link{
+.footer__menu-link {
     text-decoration-skip-ink: none;
     text-decoration-thickness: 1px;
     text-underline-offset: 3px;
 }
 
-.footer__menu-link_active{
+.footer__menu-link_active {
     text-decoration-line: none;
 }
 
-.footer__social-list{
+.footer__social-list {
     display: flex;
     flex-direction: row;
     justify-content: end;
     gap: 48px;
 }
 
-.footer__social-list-item{
+.footer__social-list-item {
     list-style: none;
 }
 
-.footer__social-link{
+.footer__social-link {
     height: 100%;
     text-decoration: none;
 }
 
-.footer__social-icon{
+.footer__social-icon {
     width: 48px;
     height: 48px;
 }
